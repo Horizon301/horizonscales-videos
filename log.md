@@ -54,55 +54,58 @@ Watch rate = average watch time ÷ length. Engagement = (likes + comments + shar
 | #14 three-second-test | YouTube | Nov 11 eve | 5 | – | 0 | 0 | – | – | 0% | – | no (<300) |
 | #14 three-second-test | Facebook | Nov 11 eve | 20 | ≈5% (1 s of 22) | 0 | 0 | – | – | 0% | – | no (<300) |
 | #15 worst-time | TikTok | Nov 12 | 127 | ≈18% (3.95 s of 22.2) | 2 | 0 | 0 | – | 1.6% | – | no (<300) |
-| #15 worst-time | Instagram | Nov 12 | 134 | ≈36% (7.91 s of 22.2) | 3 | 0 | 0 | 0 | 2.2% | 30.6% | no (<300) |
+| #15 worst-time | Instagram | Nov 12 | 134 | ≈36% (7.91 s of 22.2) | 3 | 0 | 0 | 0 | 2.2% | 30.2% | no (<300) |
 | #15 worst-time | YouTube | Nov 12 | 1,338 | – (no watch time from Buffer or Metricool) | 16 | 0 | – | – | 1.2% | – | yes (views, likes, comments only) |
 | #15 worst-time | Facebook | Nov 12 | 11 | ≈9% (2 s of 22.2) | 0 | 0 | – | – | 0% | – | no (<300) |
 | #16 find-the-painter | TikTok | Nov 13 | 85 | ≈18% (4.24 s of 23.5) | 1 | 0 | 0 | – | 1.2% | – | no (<300) |
-| #16 find-the-painter | Instagram | Nov 13 | 1,321 | **≈47% (10.96 s of 23.5)** | 15 | 0 | 1 | 2 | 1.4% | 47.3% (Metricool, at 492 views) | **yes** (first counted watch rate for a no-voice video; 48 h old on Nov 15; latest Buffer numbers are from ~33 h) |
+| #16 find-the-painter | Instagram | Nov 13 | 1,321 | **≈47% (10.96 s of 23.5)** | 15 | 0 | 1 | 2 | 1.4% | 44.2% (Metricool, at 1,321 views) | **yes** (first counted watch rate for a no-voice video; 48 h old on Nov 15; latest Buffer numbers are from ~33 h) |
 | #16 find-the-painter | YouTube | Nov 13 | 190 | – | 1 | 0 | – | – | 0.5% | – | no (<300) |
 | #16 find-the-painter | Facebook | Nov 13 | 26 | ≈9% (2 s of 23.5) | 0 | 0 | – | – | 0% | – | no (<300) |
 | #17 dead-number | TikTok | Nov 14 | 131 | ≈7% (1.57 s of 23.5) | 0 | 0 | 0 | – | 0% | – | no (<300) |
-| #17 dead-number | Instagram | Nov 14 | 61 | ≈15% (3.41 s of 23.5) | 0 | 0 | 0 | 0 | 0% | – (Metricool doesn't list it) | no (<300) |
+| #17 dead-number | Instagram | Nov 14 | 61 | ≈15% (3.41 s of 23.5) | 0 | 0 | 0 | 0 | 0% | 82.5% | no (<300) |
 | #17 dead-number | YouTube | Nov 14 | 41 | – | 0 | 0 | – | – | 0% | – | no (<300) |
 | brag-launch (hand-made) | TikTok | Nov 14 eve | 63 | ≈11% (2.28 s of 20) | 0 | 0 | 0 | – | 0% | – | no (<300) |
-| brag-launch (hand-made) | Instagram | Nov 14 eve | 29 | ≈11% (2.24 s of 20) | 0 | 0 | 0 | 0 | 0% | – | no (<300) |
+| brag-launch (hand-made) | Instagram | Nov 14 eve | 29 | ≈11% (2.24 s of 20) | 0 | 0 | 0 | 0 | 0% | 82.1% | no (<300) |
 | brag-launch (hand-made) | YouTube | Nov 14 eve | 34 | – | 1 | 0 | – | – | 2.9% | – | no (<300) |
 | #18 three-roofers | TikTok | Nov 15 | 366 | **≈24% (5.76 s of 24)** | 10 | 0 | 0 | – | 2.7% | – | **yes** (first counted nightly TikTok watch rate) |
-| #18 three-roofers | Instagram | Nov 15 | 171 | ≈35% (8.31 s of 24) | 1 | 0 | 0 | 0 | 0.6% | – (Metricool doesn't list it) | no (<300) |
+| #18 three-roofers | Instagram | Nov 15 | 171 | ≈35% (8.31 s of 24) | 1 | 0 | 0 | 0 | 0.6% | 41.1% | no (<300) |
 | #18 three-roofers | YouTube | Nov 15 | 538 | – (no watch time) | 5 | 0 | – | – | 0.9% | – | yes (views, likes, comments only) |
 | #19 one-tap | TikTok | Nov 16 | 108 | ≈8% (1.89 s of 23) | 0 | 0 | 0 | – | 0% | – | no (<300) |
-| #19 one-tap | Instagram | Nov 16 | 26 | ≈12% (2.84 s of 23) | 0 | 0 | 0 | 0 | 0% | – (Metricool doesn't list it) | no (<300) |
+| #19 one-tap | Instagram | Nov 16 | 26 | ≈12% (2.84 s of 23) | 0 | 0 | 0 | 0 | 0% | 70.8% | no (<300) |
 | #19 one-tap | YouTube | Nov 16 | 10 | – | 0 | 0 | – | – | 0% | – | no (<300) |
 | #20 spot-it | TikTok | Nov 17 | 101 | ≈8% (1.88 s of 23.5) | 0 | 0 | 0 | – | 0% | – | no (<300) |
-| #20 spot-it | Instagram | Nov 17 | 54 | ≈20% (4.59 s of 23.5) | 0 | 0 | 0 | 0 | 0% | – (Metricool doesn't list it) | no (<300) |
+| #20 spot-it | Instagram | Nov 17 | 54 | ≈20% (4.59 s of 23.5) | 0 | 0 | 0 | 0 | 0% | 69.2% | no (<300) |
 | #20 spot-it | YouTube | Nov 17 | 193 | – | 0 | 0 | – | – | 0% | – | no (<300) |
 | #22 next-plumber | TikTok | Nov 18 | 109 | ≈8% (1.96 s of 24) | 1 | 0 | 0 | – | 0.9% | – | no (<300) |
-| #22 next-plumber | Instagram | Nov 18 | 126 | ≈20% (4.80 s of 24) | 0 | 0 | 0 | 0 | 0% | – (Metricool doesn't list it) | no (<300) |
+| #22 next-plumber | Instagram | Nov 18 | 126 | ≈20% (4.80 s of 24) | 0 | 0 | 0 | 0 | 0% | 54.3% | no (<300) |
 | #22 next-plumber | YouTube | Nov 18 | 41 | – | 0 | 0 | – | – | 0% | – | no (<300) |
 | #23 after-five | TikTok | Nov 19 | 78 | ≈10% (2.19 s of 22.2) | 1 | 0 | 0 | – | 1.3% | – | no (<300) |
-| #23 after-five | Instagram | Nov 19 | 86 | ≈34% (7.49 s of 22.2) | 0 | 0 | 0 | 0 | 0% | – (Metricool doesn't list it) | no (<300) |
+| #23 after-five | Instagram | Nov 19 | 86 | ≈34% (7.49 s of 22.2) | 0 | 0 | 0 | 0 | 0% | 55.8% | no (<300) |
 | #23 after-five | YouTube | Nov 19 | 55 | – | 0 | 0 | – | – | 0% | – | no (<300) |
 | #24 first-reply | TikTok | Nov 20 | 91 | ≈4% (1.02 s of 22.8) | 0 | 0 | 0 | – | 0% | – | no (<300) |
-| #24 first-reply | Instagram | Nov 20 | 52 | ≈22% (4.91 s of 22.8) | 0 | 0 | 0 | 0 | 0% | – (Metricool doesn't list it) | no (<300) |
+| #24 first-reply | Instagram | Nov 20 | 52 | ≈22% (4.91 s of 22.8) | 0 | 0 | 0 | 0 | 0% | 78.3% | no (<300) |
 | #24 first-reply | YouTube | Nov 20 | 9 | – | 0 | 0 | – | – | 0% | – | no (<300) |
 | #25 dead-january | TikTok | Nov 21 | 113 | ≈5% (1.12 s of 23.4) | 0 | 0 | 0 | – | 0% | – | no (<300) |
-| #25 dead-january | Instagram | Nov 21 | 14 | ≈14% (3.38 s of 23.4) | 0 | 0 | 0 | 0 | 0% | – (Metricool doesn't list it) | no (<300) |
+| #25 dead-january | Instagram | Nov 21 | 14 | ≈14% (3.38 s of 23.4) | 0 | 0 | 0 | 0 | 0% | 76.9% | no (<300) |
 | #25 dead-january | YouTube | Nov 21 | 35 | – | 0 | 0 | – | – | 0% | – | no (<300) |
 | #26 slow-site | TikTok | Nov 22 | 110 | ≈5% (1.21 s of 23.4) | 1 | 0 | 0 | – | 0.9% | – | no (<300) |
-| #26 slow-site | Instagram | Nov 22 | 63 | ≈24% (5.71 s of 23.4) | 0 | 0 | 0 | 0 | 0% | – (Metricool doesn't list it) | no (<300) |
+| #26 slow-site | Instagram | Nov 22 | 63 | ≈24% (5.71 s of 23.4) | 0 | 0 | 0 | 0 | 0% | 74.5% | no (<300) |
 | #26 slow-site | YouTube | Nov 22 | 33 | – | 1 | 0 | – | – | 3.0% | – | no (<300) |
-| #27 three-reviews | TikTok | Nov 23 | 102 | ≈6% (1.33 s of 23.4) | 1 | 0 | 0 | – | 1.0% | – | no (<300) |
-| #27 three-reviews | Instagram | Nov 23 | 7 | ≈14% (3.30 s of 23.4) | 0 | 0 | 0 | 0 | 0% | – (Metricool doesn't list it) | no (<300) |
+| #27 three-reviews | TikTok | Nov 23 | 103 | ≈6% (1.48 s of 23.4) | 1 | 0 | 0 | – | 1.0% | – | no (<300) |
+| #27 three-reviews | Instagram | Nov 23 | 7 | ≈22% (5.19 s of 23.4) | 0 | 0 | 0 | 0 | 0% | 85.7% | no (<300) |
 | #27 three-reviews | YouTube | Nov 23 | 66 | – | 0 | 0 | – | – | 0% | – | no (<300) |
-| #28 full-hands | TikTok | Nov 24 | 71 | ≈8% (1.96 s of 23.4) | 0 | 0 | 0 | – | 0% | – | no (<300) |
-| #28 full-hands | Instagram | Nov 24 | 120 | ≈33% (7.67 s of 23.4) | 0 | 0 | 0 | 0 | 0% | – (Metricool doesn't list it) | no (<300) |
+| #28 full-hands | TikTok | Nov 24 | 71 | ≈10% (2.29 s of 23.4) | 0 | 0 | 0 | – | 0% | – | no (<300) |
+| #28 full-hands | Instagram | Nov 24 | 120 | ≈33% (7.67 s of 23.4) | 0 | 0 | 0 | 0 | 0% | 52.8% | no (<300) |
 | #28 full-hands | YouTube | Nov 24 | 77 | – | 0 | 0 | – | – | 0% | – | no (<300) |
 | #29 cold-wait (voice, v3) | TikTok | Nov 25 | 79 | ≈9% (2.74 s of 30.4) | 0 | 0 | 0 | – | 0% | – | no (<300) |
-| #29 cold-wait (voice, v3) | Instagram | Nov 25 | 106 | ≈22% (6.62 s of 30.4) | 1 | 0 | 0 | 0 | 0.9% | – (Metricool doesn't list it) | no (<300) |
-| #29 cold-wait (voice, v3) | YouTube | Nov 25 | 41 | – | 0 | 0 | – | – | 0% | – | no (<300) |
+| #29 cold-wait (voice, v3) | Instagram | Nov 25 | 106 | ≈22% (6.62 s of 30.4) | 1 | 0 | 0 | 0 | 0.9% | 54.5% | no (<300) |
+| #29 cold-wait (voice, v3) | YouTube | Nov 25 | 39 | – | 0 | 0 | – | – | 0% | – | no (<300) |
 | #30 never-done (voice, v3) | TikTok | Nov 26 | 120 | ≈8% (2.37 s of 29.3) | 0 | 0 | 0 | – | 0% | – | no (<300) |
-| #30 never-done (voice, v3) | Instagram | Nov 26 | 154 | ≈27% (8.0 s of 29.3) | 1 | 0 | 0 | 0 | 0.6% | – (Metricool doesn't list it) | no (<300) |
+| #30 never-done (voice, v3) | Instagram | Nov 26 | 154 | ≈27% (8.0 s of 29.3) | 1 | 0 | 0 | 0 | 0.6% | 44.2% | no (<300) |
 | #30 never-done (voice, v3) | YouTube | Nov 26 | 36 | – | 0 | 0 | – | – | 0% | – | no (<300) |
+| #31 on-top (voice, v3) | TikTok | Nov 27 | 91 | ≈11% (2.86 s of 26.4) | 0 | 0 | 0 | – | 0% | – | no (<300) |
+| #31 on-top (voice, v3) | Instagram | Nov 27 | 110 | ≈26% (6.82 s of 26.4) | 0 | 0 | 0 | 0 | 0% | 49.0% | no (<300) |
+| #31 on-top (voice, v3) | YouTube | Nov 27 | 63 | – | 1 | 0 | – | – | 1.6% | – | no (<300) |
 
 Baseline pulled Nov 10 from Metricool (TikTok average watch time comes in whole seconds, so short-video rates are rough). #9 was too new to count.
 
@@ -152,6 +155,8 @@ Nov 27 pull (nightly run, 1:30 AM MT; Buffer numbers refreshed by Buffer Nov 26,
 Nov 28 pull (nightly run, 1:30 AM MT; Buffer numbers refreshed by Buffer Nov 28, 12:02 AM MT (TikTok), Nov 27, 7 PM MT (Instagram) and Nov 27, 10:28 PM MT (YouTube); Metricool best-time only). **#29 cold-wait passed 48 h** (rows above, all under 300, nothing counts; first v3 video with Kai's voice): TikTok 79 views at ≈9% (2.74 s), Instagram 106 at ≈22% (6.62 s), 1 like; YouTube 41. Too early to count, for the record: **#30 never-done** (Nov 26, 10 AM, ~40 h): TikTok 120 views, 2.37 s (≈8% of 29.3 s); Instagram 154 views, 8.0 s (≈27%), 1 like; YouTube 35 views. **#31 on-top** (Nov 27, 10 AM, ~16 h; all 3 posts "sent"): TikTok 85 views, 2.71 s (≈10% of 26.4 s); Instagram 92 views, 6.48 s (≈25%); YouTube 50 views. The three v3 videos hold TikTok viewers 2.4–2.7 s (#22–#28: 1.0–2.2 s) and Instagram viewers 6.5–8.0 s; nothing has passed 300 views. Counted watch rates so far (all TEXT): #16 Instagram ≈47%, #18 TikTok ≈24%. Buffer numbers: same fields as before (watch time yes on TikTok and Instagram, no on YouTube). 0 posts were scheduled in Buffer before tonight's 3.
 
 Nov 29 pull (nightly run, 1:30 AM MT; Buffer numbers refreshed by Buffer Nov 28, 5:23 AM MT (TikTok, before #32 posted), Nov 28, 7 PM MT (Instagram) and Nov 28, 10:51 PM MT (YouTube); Metricool best-time only). **#30 never-done passed 48 h** (rows above, all under 300, nothing counts): TikTok 120 views at ≈8% (2.37 s), Instagram 154 at ≈27% (8.0 s), 1 like; YouTube 36. Too early to count, for the record: **#31 on-top** (Nov 27, 10 AM, ~40 h): TikTok 86 views, 2.70 s (≈10% of 26.4 s); Instagram 110 views, 6.82 s (≈26%); YouTube 63 views, 1 like. **#32 locked-out** (Nov 28, 10 AM, ~16 h; all 3 posts "sent"): TikTok no numbers yet (Buffer last refreshed TikTok before it posted); Instagram 124 views, 7.63 s (≈27% of 27.8 s); YouTube 60 views, 1 like. The four v3 videos hold TikTok viewers 2.4–2.7 s and Instagram viewers 6.6–8.0 s (≈22–27%); nothing has passed 300 views. Counted watch rates so far (all TEXT): #16 Instagram ≈47%, #18 TikTok ≈24%. Buffer numbers: same fields as before (watch time yes on TikTok and Instagram, no on YouTube). 0 posts were scheduled in Buffer before tonight's 3.
+
+Nov 29 Sunday scorecard pull (11:45 AM MT; Buffer numbers refreshed by Buffer Nov 29, 4:23 AM MT (TikTok), 4:03 AM MT (Instagram) and Nov 28, 10:51 PM MT (YouTube); Metricool pulled for Instagram, TikTok and YouTube). **#31 on-top passed 48 h** (rows above, all under 300, nothing counts): TikTok 91 views at ≈11% (2.86 s), Instagram 110 at ≈26% (6.82 s), skip 49.0%; YouTube 63, 1 like. Refreshed: #27 TikTok 103 views, 1.48 s; #27 Instagram 5.19 s (≈22%, 7 views); #28 TikTok 2.29 s (≈10%); #29 YouTube 39. **Metricool lists Instagram Reels again (through #32), so Instagram skip rates are filled in for #15–#30 and brag-launch:** the four v3 videos skip 44–55% in the first 3 s, against 53–86% for #19–#28. Metricool's TikTok list runs through #31 (whole-second watch time, same views as Buffer); it still returns no YouTube numbers. Too early to count, for the record: **#32 locked-out** (Nov 28, ~26 h): TikTok 121 views, 2.23 s (≈8% of 27.8 s); Instagram 126 views, 7.70 s (≈28%), skip 44.5%; YouTube 60, 1 like. **#33 next-day** (today, 10 AM, ~2 h; all 3 posts "sent"): 0 views reported so far. All 21 Buffer posts from Nov 23–29 are "sent", none failed; 0 posts scheduled on any channel. No post this week passed 300 views on any app. Buffer numbers: same fields as before (watch time yes on TikTok and Instagram, no on YouTube). Scorecard: `scorecards/2026-11-29.md`.
 
 ## Tests
 - **Nov 24: RUNBOOK section 3 and the music rule rewritten (Kai: "the content is still really bad the music is really choppy ... the videos don't make much sense or is not relevant").** Finding: #22–#28 were all one small phone with tiny text on a still background; TikTok watch time 1–2 s (4–10%). New rules: a person and the problem big in frame 0, motion in the first half second, 2-line hook, people not screens, fill the frame, third person only, 15–21 s, one steady groove with no stops. Model: `kit/examples/model-847pm/`. Compare #29 onward against #22–#28.
