@@ -106,12 +106,21 @@ Watch rate = average watch time ÷ length. Engagement = (likes + comments + shar
 | #31 on-top (voice, v3) | TikTok | Nov 27 | 91 | ≈11% (2.86 s of 26.4) | 0 | 0 | 0 | – | 0% | – | no (<300) |
 | #31 on-top (voice, v3) | Instagram | Nov 27 | 110 | ≈26% (6.82 s of 26.4) | 0 | 0 | 0 | 0 | 0% | 49.0% | no (<300) |
 | #31 on-top (voice, v3) | YouTube | Nov 27 | 63 | – | 1 | 0 | – | – | 1.6% | – | no (<300) |
-| #32 locked-out (voice, v3) | TikTok | Nov 28 | 121 | ≈8% (2.23 s of 27.8) | 0 | 0 | 0 | – | 0% | – | no (<300) |
-| #32 locked-out (voice, v3) | Instagram | Nov 28 | 126 | ≈28% (7.87 s of 27.8) | 0 | 0 | 0 | 0 | 0% | 43.8% | no (<300) |
+| #32 locked-out (voice, v3) | TikTok | Nov 28 | 123 | ≈8% (2.21 s of 27.8) | 1 | 0 | 0 | – | 0.8% | – | no (<300) |
+| #32 locked-out (voice, v3) | Instagram | Nov 28 | 126 | ≈28% (7.80 s of 27.8) | 0 | 0 | 0 | 0 | 0% | 43.8% | no (<300) |
 | #32 locked-out (voice, v3) | YouTube | Nov 28 | 73 | – | 1 | 0 | – | – | 1.4% | – | no (<300) |
-| #33 next-day (voice, v3) | TikTok | Nov 29 | 94 | ≈11% (3.31 s of 30.7) | 0 | 0 | 0 | – | 0% | – | no (<300) |
-| #33 next-day (voice, v3) | Instagram | Nov 29 | 142 | ≈36% (11.12 s of 30.7) | 0 | 0 | 0 | 0 | 0% | 41.9% | no (<300) |
+| #33 next-day (voice, v3) | TikTok | Nov 29 | 95 | ≈11% (3.31 s of 30.7) | 0 | 0 | 0 | – | 0% | – | no (<300) |
+| #33 next-day (voice, v3) | Instagram | Nov 29 | 142 | ≈36% (11.05 s of 30.7) | 0 | 0 | 0 | 0 | 0% | 41.9% | no (<300) |
 | #33 next-day (voice, v3) | YouTube | Nov 29 | 44 | – | 0 | 0 | – | – | 0% | – | no (<300) |
+| #34 no-message (voice, v3) | TikTok | Nov 30 | 186 | **≈26% (8.27 s of 31.3)** | 2 | 0 | 0 | – | 1.1% | – | no (<300) |
+| #34 no-message (voice, v3) | Instagram | Nov 30 | 141 | ≈37% (11.63 s of 31.3) | 2 | 0 | 0 | 0 | 1.4% | **29.8%** (Metricool, at 140 views) | no (<300) |
+| #34 no-message (voice, v3) | YouTube | Nov 30 | 101 | – | 0 | 0 | – | – | 0% | – | no (<300) |
+| #35 up-the-ladder (voice, v3) | TikTok | Dec 1 | 180 | **≈24% (6.28 s of 26.1)** | 6 | 0 | 0 | – | 3.3% | – | no (<300) |
+| #35 up-the-ladder (voice, v3) | Instagram | Dec 1 | 150 | ≈36% (9.40 s of 26.1) | 1 | 0 | 0 | 0 | 0.7% | – (Metricool doesn't list it yet) | no (<300) |
+| #35 up-the-ladder (voice, v3) | YouTube | Dec 1 | 121 | – | 0 | 0 | – | – | 0% | – | no (<300) |
+| #36 no-reviews (voice, v3) | TikTok | Dec 2 | 88 | ≈14% (3.92 s of 27.3) | 2 | 0 | 0 | – | 2.3% | – | no (<300) |
+| #36 no-reviews (voice, v3) | Instagram | Dec 2 | 68 | ≈25% (6.88 s of 27.3) | 0 | 0 | 0 | 0 | 0% | – (Metricool doesn't list it yet) | no (<300) |
+| #36 no-reviews (voice, v3) | YouTube | Dec 2 | 160 | – | 1 | 0 | – | – | 0.6% | – | no (<300) |
 
 Baseline pulled Nov 10 from Metricool (TikTok average watch time comes in whole seconds, so short-video rates are rough). #9 was too new to count.
 
@@ -169,6 +178,8 @@ Nov 30 pull (nightly run, 1:30 AM MT; Buffer numbers refreshed by Buffer Nov 29,
 Dec 1 pull (nightly run, 1:30 AM MT; Buffer numbers refreshed by Buffer Nov 30, 3:25 AM MT (TikTok, before #34 posted), Nov 30, 7 PM MT (Instagram) and Dec 1, 12:57 AM MT (YouTube); Metricool for best time and Instagram skip rate). **#32 locked-out passed 48 h** (rows above, all under 300, nothing counts): TikTok 121 views at ≈8% (2.23 s), Instagram 126 at ≈28% (7.87 s), skip 43.8%; YouTube 73, 1 like. Too early to count, for the record: **#33 next-day** (Nov 29, 10 AM, ~40 h): TikTok 86 views, 3.10 s (≈10% of 30.7 s, the longest TikTok watch time of the v3 videos); Instagram 142 views, 11.21 s (≈37%), skip 41.9%; YouTube 44 views. **#34 no-message** (Nov 30, 10 AM, ~16 h; all 3 posts "sent"): TikTok no numbers yet (Buffer last refreshed TikTok before it posted); Instagram 140 views, **11.69 s (≈37% of 31.3 s), the longest Instagram watch time of any nightly video**, 2 likes, **skip 29.8%, the lowest Instagram skip rate of any video** (#15 was 30.2%); YouTube 101 views. The six v3 videos hold Instagram viewers 6.6–11.7 s (≈22–37%), and the last two (#33, #34) are the two longest; nothing has passed 300 views. Counted watch rates so far (all TEXT): #16 Instagram ≈47%, #18 TikTok ≈24%. Buffer numbers: same fields as before (watch time yes on TikTok and Instagram, no on YouTube). 0 posts were scheduled in Buffer before tonight's 3.
 
 Dec 2 pull (nightly run, 1:30 AM MT; Buffer numbers refreshed by Buffer Dec 2, 1:27 AM MT (TikTok), Dec 2, 1:05 AM MT (Instagram) and Dec 1, 12:57 AM MT (YouTube, older posts; #35's YouTube row was last refreshed 3 minutes after posting); Metricool for best time and Instagram skip rate). **#33 next-day passed 48 h** (rows above, all under 300, nothing counts): TikTok 94 views at ≈11% (3.31 s), Instagram 142 at ≈36% (11.12 s; the best Instagram watch rate of the v3 videos so far, but under 300), skip 41.9%; YouTube 44. Too early to count, for the record: **#34 no-message** (Nov 30, 10 AM, ~40 h): TikTok 185 views, 8.27 s (≈26% of 31.3 s), 1 like; Instagram 141 views, 11.72 s (≈37%), 2 likes, skip 29.8% (the lowest Instagram skip rate recorded, just under #15's 30.2%); YouTube 101. **#35 up-the-ladder** (Dec 1, 10 AM, ~16 h, published on all 3 apps): TikTok 156 views, 5.9 s (≈23% of 26.1 s), 5 likes; Instagram 144 views, 9.45 s (≈36%), 1 like; YouTube not refreshed yet (shows 0). Still no v3 post past 300 views on any app. Early sign, not counted: the last two TikTok posts (#34, #35) are holding viewers 6–8 s where #29–#33 held 2–3 s.
+
+Dec 6 Sunday scorecard pull (about 12 PM MT; Buffer numbers refreshed by Buffer Dec 5, 9:06 PM MT (Instagram), 9:30 PM MT (TikTok) and Dec 6, 7:09 AM MT (YouTube); Metricool pulled for Instagram, TikTok and YouTube). **#34, #35 and #36 passed 48 h** (rows above, all under 300 views, so none counts). #32 and #33 rows refreshed (small changes). Metricool lists Instagram Reels through #34 (skip rate 29.8%, the lowest so far) and TikTok through #36 (views match Buffer); it still returns nothing for YouTube. **No nightly video was made Dec 3–6:** the "Nightly Horizon Scales video" scheduled task was turned off on Dec 2 at 12:44 PM MT (no reason recorded in the repo or HQ), and Buffer has no posts created after Dec 2. Still no counted watch rate since #18 (Nov 15).
 
 ## Tests
 - **Nov 24: RUNBOOK section 3 and the music rule rewritten (Kai: "the content is still really bad the music is really choppy ... the videos don't make much sense or is not relevant").** Finding: #22–#28 were all one small phone with tiny text on a still background; TikTok watch time 1–2 s (4–10%). New rules: a person and the problem big in frame 0, motion in the first half second, 2-line hook, people not screens, fill the frame, third person only, 15–21 s, one steady groove with no stops. Model: `kit/examples/model-847pm/`. Compare #29 onward against #22–#28.
