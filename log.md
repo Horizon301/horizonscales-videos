@@ -109,16 +109,16 @@ Watch rate = average watch time ÷ length. Engagement = (likes + comments + shar
 | #32 locked-out (voice, v3) | TikTok | Nov 28 | 123 | ≈8% (2.09 s of 27.8) | 1 | 0 | 0 | – | 0.8% | – | no (<300) |
 | #32 locked-out (voice, v3) | Instagram | Nov 28 | 126 | ≈28% (7.80 s of 27.8) | 0 | 0 | 0 | 0 | 0% | 43.8% | no (<300) |
 | #32 locked-out (voice, v3) | YouTube | Nov 28 | 73 | – | 1 | 0 | – | – | 1.4% | – | no (<300) |
-| #33 next-day (voice, v3) | TikTok | Nov 29 | 95 | ≈10% (3.09 s of 30.7) | 0 | 0 | 0 | – | 0% | – | no (<300) |
+| #33 next-day (voice, v3) | TikTok | Nov 29 | 97 | ≈10% (3.04 s of 30.7) | 0 | 0 | 0 | – | 0% | – | no (<300) |
 | #33 next-day (voice, v3) | Instagram | Nov 29 | 142 | ≈36% (11.05 s of 30.7) | 0 | 0 | 0 | 0 | 0% | 41.9% | no (<300) |
 | #33 next-day (voice, v3) | YouTube | Nov 29 | 44 | – | 0 | 0 | – | – | 0% | – | no (<300) |
 | #34 no-message (voice, v3) | TikTok | Nov 30 | 186 | **≈26% (7.99 s of 31.3)** | 2 | 0 | 0 | – | 1.1% | – | no (<300) |
 | #34 no-message (voice, v3) | Instagram | Nov 30 | 141 | ≈37% (11.63 s of 31.3) | 2 | 0 | 0 | 0 | 1.4% | **29.8%** (Metricool, at 140 views) | no (<300) |
-| #34 no-message (voice, v3) | YouTube | Nov 30 | 101 | – | 0 | 0 | – | – | 0% | – | no (<300) |
+| #34 no-message (voice, v3) | YouTube | Nov 30 | 102 | – | 0 | 0 | – | – | 0% | – | no (<300) |
 | #35 up-the-ladder (voice, v3) | TikTok | Dec 1 | 181 | ≈22% (5.75 s of 26.1) | 6 | 0 | 0 | – | 3.3% | – | no (<300) |
 | #35 up-the-ladder (voice, v3) | Instagram | Dec 1 | 150 | ≈36% (9.40 s of 26.1) | 1 | 0 | 0 | 0 | 0.7% | – (Metricool doesn't list it yet) | no (<300) |
 | #35 up-the-ladder (voice, v3) | YouTube | Dec 1 | 121 | – | 0 | 0 | – | – | 0% | – | no (<300) |
-| #36 no-reviews (voice, v3) | TikTok | Dec 2 | 89 | ≈14% (3.77 s of 27.3) | 2 | 0 | 0 | – | 2.2% | – | no (<300) |
+| #36 no-reviews (voice, v3) | TikTok | Dec 2 | 93 | ≈13% (3.64 s of 27.3) | 2 | 0 | 0 | – | 2.2% | – | no (<300) |
 | #36 no-reviews (voice, v3) | Instagram | Dec 2 | 68 | ≈25% (6.88 s of 27.3) | 0 | 0 | 0 | 0 | 0% | – (Metricool doesn't list it yet) | no (<300) |
 | #36 no-reviews (voice, v3) | YouTube | Dec 2 | 160 | – | 1 | 0 | – | – | 0.6% | – | no (<300) |
 
@@ -182,6 +182,8 @@ Dec 2 pull (nightly run, 1:30 AM MT; Buffer numbers refreshed by Buffer Dec 2, 1
 Dec 6 Sunday scorecard pull (about 12 PM MT; Buffer numbers refreshed by Buffer Dec 5, 9:06 PM MT (Instagram), 9:30 PM MT (TikTok) and Dec 6, 7:09 AM MT (YouTube); Metricool pulled for Instagram, TikTok and YouTube). **#34, #35 and #36 passed 48 h** (rows above, all under 300 views, so none counts). #32 and #33 rows refreshed (small changes). Metricool lists Instagram Reels through #34 (skip rate 29.8%, the lowest so far) and TikTok through #36 (views match Buffer); it still returns nothing for YouTube. **No nightly video was made Dec 3–6:** the "Nightly Horizon Scales video" scheduled task was turned off on Dec 2 at 12:44 PM MT (no reason recorded in the repo or HQ), and Buffer has no posts created after Dec 2. Still no counted watch rate since #18 (Nov 15).
 
 Dec 13 Sunday scorecard pull (about 11:45 AM MT; Buffer numbers refreshed by Buffer Dec 12, 4:48 PM MT (TikTok), Dec 12, 7:03 PM MT (Instagram) and 6:55 PM MT (YouTube); Metricool pulled for Instagram, TikTok and YouTube, Nov 13 – Dec 13). **No new posts: Buffer has no post created after Dec 2, and nothing is scheduled, in draft or failed.** The "Nightly Horizon Scales video" scheduled task is still off (turned off Dec 2, 12:44 PM MT). Buffer refreshed TikTok average watch time down a little for older videos: #32 2.09 s, #33 3.09 s, #34 7.99 s (still ≈26%), **#35 5.75 s (≈22%, was ≈24%)**, #36 3.77 s; views moved by 0–1. Instagram and YouTube rows unchanged. Metricool still lists Instagram Reels only through #34 (no skip rate for #35 or #36) and still returns nothing for YouTube. Still no counted watch rate since #18 (Nov 15). Buffer fields: same as before (TikTok and Instagram give average and total watch time; YouTube gives views, likes, comments and engagement rate only).
+
+Dec 20 Sunday scorecard pull (about 11:45 AM MT; Buffer numbers refreshed by Buffer Dec 20, 6:12 AM MT (Instagram), 6:51 AM MT (TikTok) and Dec 19, 11:44 AM MT (YouTube); Metricool pulled for Instagram, TikTok and YouTube, Nov 20 – Dec 20). **No new posts for the third week: Buffer has no post created after Dec 2, and nothing is scheduled, in draft or failed.** The "Nightly Horizon Scales video" scheduled task is still off (turned off Dec 2, 12:44 PM MT). Small refreshes: #33 TikTok 97 views, 3.04 s (≈10%); #34 YouTube 102; #36 TikTok 93 views, 3.64 s (≈13%, was ≈14%). Every other row unchanged. Metricool still lists Instagram Reels only through #34 and TikTok through #36 (same views as Buffer), and still returns nothing for YouTube. Still no counted watch rate since #18 (Nov 15). Buffer fields: same as before (TikTok and Instagram give average and total watch time and reach; YouTube gives views, likes, comments and engagement rate only).
 
 ## Tests
 - **Nov 24: RUNBOOK section 3 and the music rule rewritten (Kai: "the content is still really bad the music is really choppy ... the videos don't make much sense or is not relevant").** Finding: #22–#28 were all one small phone with tiny text on a still background; TikTok watch time 1–2 s (4–10%). New rules: a person and the problem big in frame 0, motion in the first half second, 2-line hook, people not screens, fill the frame, third person only, 15–21 s, one steady groove with no stops. Model: `kit/examples/model-847pm/`. Compare #29 onward against #22–#28.
